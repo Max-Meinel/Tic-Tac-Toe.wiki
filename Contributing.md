@@ -8,7 +8,7 @@ If you fork the repository, the repository gets cloned to your own GitHub accoun
 
 2. Clone the repository to your Computer
 ```
-git clone https://github.com/github_username/Tic-Tac-Toe.git
+git clone https://github.com/your_github_username/Tic-Tac-Toe.git
 ```
 
 3. Navigate to the cloned directory, create a new branch and switch to the created branch
