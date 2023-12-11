@@ -53,7 +53,8 @@ git push -u origin your-branch-name
 replace the your-branch-name with the name of your branch created earlier.
 # 4. Submitting your code via a pull request
 Now you need to press the `Compare & pull request` button.
-image
+![https://github.com/Max-Meinel/Tic-Tac-Toe/blob/main/media/compare-and-pull-req.png](compare-and-pull-req)
 Now you need to explain the code you extended and press the `Create pull request` button after.
+![https://github.com/Max-Meinel/Tic-Tac-Toe/blob/main/media/send-pull-req.png](send-pull-req)
 # 5. Wait for us to merge and pull your request
 As soon as you asked for the pull request, you have to wait for us to hopefully accept your request and merge and commit your changes to the project.
