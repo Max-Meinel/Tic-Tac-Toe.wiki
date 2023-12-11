@@ -1,1 +1,1 @@
-# How to claim an Issue
+# 1. How to claim an Issue
