@@ -12,7 +12,7 @@ Change the `your_github_username` with your own GitHub username. The `git clone`
 git clone https://github.com/your_github_username/Tic-Tac-Toe.git
 ```
 
-## Navigate to the cloned directory, create a new branch and switch to the created branch
+## Navigate to the cloned directory
 ```
 cd Tic-Tac-Toe
 ```
