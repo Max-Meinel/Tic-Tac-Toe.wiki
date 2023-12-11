@@ -6,8 +6,9 @@ sdfsdfsdfsdf
 If you fork the repository, the repository gets cloned to your own GitHub account, so you can work on it
 ![fork-repository](https://github.com/Max-Meinel/Tic-Tac-Toe/blob/main/media/fork_repository)
 2. Clone the repository to your Computer
-`git clone https://github.com/github_username/Tic-Tac-Toe.git`
-
+```
+git clone https://github.com/github_username/Tic-Tac-Toe.git
+```
 
 # 3. Making Changes to the Project
 # 4. Submitting your code via a pull request
