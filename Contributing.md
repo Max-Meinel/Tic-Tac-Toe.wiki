@@ -2,7 +2,7 @@
 sdfsdfsdfsdf
 
 # 2. Setting up your work enviroment
-1. Fork this repository
+**1. Fork this repository**
 ![fork-repository](https://github.com/Max-Meinel/Tic-Tac-Toe/blob/main/media/fork_repository)
 If you fork the repository, the repository gets cloned to your own GitHub account, so you can work on it
 
@@ -11,15 +11,15 @@ If you fork the repository, the repository gets cloned to your own GitHub accoun
 git clone https://github.com/your_github_username/Tic-Tac-Toe.git
 ```
 
-3. Navigate to the cloned directory, create a new branch and switch to the created branch
+**3. Navigate to the cloned directory, create a new branch and switch to the created branch**
 ```
 cd Tic-Tac-Toe
 ```
-4. Create a new branch
+**4. Create a new branch**
 ```
 git branch your-branch-name
 ```
-5. Switch to the created branch
+**5. Switch to the created branch**
 ```
 git checkout your-branch-name
 ```
