@@ -4,5 +4,4 @@ You can contribute by publishing ideas, suggesting, planning or building new fea
 
 We appreciate any help regardless of its form.
 
-Kind Regards
-The Tic-Tac-Toe Team
+Kind Regards </br> The Tic-Tac-Toe Team
