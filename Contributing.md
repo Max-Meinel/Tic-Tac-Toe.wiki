@@ -14,7 +14,13 @@ git clone https://github.com/your_github_username/Tic-Tac-Toe.git
 3. Navigate to the cloned directory, create a new branch and switch to the created branch
 ```
 cd Tic-Tac-Toe
+```
+4. Create a new branch
+```
 git branch your-branch-name
+```
+5. Switch to the created branch
+```
 git checkout your-branch-name
 ```
 Now the setup of your repository on your own computer and GitHub account is finished
