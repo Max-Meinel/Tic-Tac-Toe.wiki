@@ -33,5 +33,8 @@ Now the setup of your repository on your own computer and GitHub account is fini
 Now you can edit the project inside the `src` directory and can solve the issue.
 
 After you solved the issue or you want to save your progress you can show your changes with the command `git status`.
+```
+git status
+```
 # 4. Submitting your code via a pull request
 # 5. Wait for us to merge and pull your request
