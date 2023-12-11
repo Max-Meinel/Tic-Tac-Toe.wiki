@@ -2,7 +2,8 @@
 sdfsdfsdfsdf
 
 # 2. Setting up your work enviroment
-1. Fork this repository to your own Github Account
+1. Fork this repository
+If you fork the repository, the repository gets cloned to your own GitHub account, so you can work on it
 ![fork-repository](https://github.com/Max-Meinel/Tic-Tac-Toe/blob/main/media/fork_repository)
 
 
