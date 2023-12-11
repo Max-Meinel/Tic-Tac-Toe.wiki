@@ -36,5 +36,9 @@ After you solved the issue or you want to save your progress you can show your c
 ```
 git status
 ```
+With the `git add .` command you can add the whole folder to your local branch.
+```
+git add .
+```
 # 4. Submitting your code via a pull request
 # 5. Wait for us to merge and pull your request
