@@ -41,8 +41,12 @@ With the `git add .` command you can add the whole folder to your local branch.
 ```
 git add .
 ```
-## Commit changes
+## Commit and push changes
 Now commit your changes with the `git commit` command.
+```
+git commit -m "describe your commit"
+```
+Then you can push the branch to your GitHub repository.
 ```
 git push -u origin your-branch-name
 ```
