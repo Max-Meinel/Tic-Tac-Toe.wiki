@@ -50,6 +50,6 @@ replace the your-branch-name with the name of your branch created earlier.
 # 4. Submitting your code via a pull request
 Now you need to press the `Compare & pull request` button.
 image
-Them you need to explain what you did in your code and press the `Create pull request` button after.
+Then you need to explain what you did in your code and press the `Create pull request` button after.
 # 5. Wait for us to merge and pull your request
 As soon as you asked for the pull request, you have to wait for us to hopefully accept your request and merge and commit your changes to the project.
