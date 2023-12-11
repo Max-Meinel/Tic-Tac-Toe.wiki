@@ -7,6 +7,8 @@ Press the `Fork` button to fork the repository. Then the repository gets cloned 
 ![fork-repository](https://github.com/Max-Meinel/Tic-Tac-Toe/blob/main/media/fork_repository)
 
 ## Clone the repository to your computer
+Make sure you got git installed
+
 Change the `your_github_username` with your own GitHub username. The `git clone` command copies the repository to your computer.
 ```
 git clone https://github.com/your_github_username/Tic-Tac-Toe.git
