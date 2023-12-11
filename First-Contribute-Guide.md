@@ -57,4 +57,4 @@ Now you need to press the `Compare & pull request` button.
 Now you need to explain the code you extended and press the `Create pull request` button after.
 ![send-pull-req](https://github.com/Max-Meinel/Tic-Tac-Toe/blob/main/media/send-pull-req.png)
 # 5. Wait for us to merge and pull your request
-As soon as you asked for the pull request, you have to wait for us to hopefully accept your request and merge and commit your changes to the project.
+As soon as you requested for the pull request, you have to wait for us to accept your commit and merge your changes to the project.
