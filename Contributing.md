@@ -3,7 +3,7 @@ sdfsdfsdfsdf
 
 # 2. Setting up your work enviroment
 1. Fork this repository to your own Github Account
-![Uploading image.png…]()
+![fork-repository](https://github.com/Max-Meinel/Tic-Tac-Toe/blob/main/media/fork_repository)
 
 
 # 3. Making Changes to the Project
