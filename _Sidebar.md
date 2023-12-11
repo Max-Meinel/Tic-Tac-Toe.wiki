@@ -1,2 +1,2 @@
 [Contributung](https://github.com/Max-Meinel/Tic-Tac-Toe/blob/main/CONTRIBUTING.md)
-* sdfsdfsdf
+* [werwerwer](https://github.com/Max-Meinel/Tic-Tac-Toe/wiki/werwerwer)
