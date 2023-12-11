@@ -2,5 +2,4 @@
 <br>
 <br>
 **Contributung Guide**
-<br>
   [1. How to claim an Issue](https://github.com/Max-Meinel/Tic-Tac-Toe/wiki/Claim-an-Issue)
