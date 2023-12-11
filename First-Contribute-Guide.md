@@ -30,6 +30,7 @@ git checkout your-branch-name
 Now the setup of your repository on your own computer and GitHub account is finished
 
 # 3. Making Changes to the Project
+## Solve Issue
 Now you can edit the project inside the `src` directory and can solve the issue.
 
 After you solved the issue or you want to save your progress you can show your changes with the command `git status`.
@@ -41,5 +42,10 @@ With the `git add .` command you can add the whole folder to your local branch.
 git add .
 ```
 ## Commit changes
+Now commit your changes with the `git commit` command.
+```
+git push -u origin your-branch-name
+```
+replace the your-branch-name with the name of your branch created earlier.
 # 4. Submitting your code via a pull request
 # 5. Wait for us to merge and pull your request
