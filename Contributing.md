@@ -6,7 +6,7 @@ sdfsdfsdfsdf
 ![fork-repository](https://github.com/Max-Meinel/Tic-Tac-Toe/blob/main/media/fork_repository)
 If you fork the repository, the repository gets cloned to your own GitHub account, so you can work on it
 
-2. Clone the repository to your Computer
+*2. Clone the repository to your Computer*
 ```
 git clone https://github.com/your_github_username/Tic-Tac-Toe.git
 ```
