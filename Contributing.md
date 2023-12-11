@@ -24,6 +24,8 @@ git branch your-branch-name
 git checkout your-branch-name
 ```
 Now the setup of your repository on your own computer and GitHub account is finished
+
 # 3. Making Changes to the Project
+
 # 4. Submitting your code via a pull request
 # 5. Wait for us to merge and pull your request
