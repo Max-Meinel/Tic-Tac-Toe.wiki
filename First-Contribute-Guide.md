@@ -30,8 +30,8 @@ git checkout your-branch-name
 Now the setup of your repository on your own computer and GitHub account is finished
 
 # 3. Making Changes to the Project
-## Solve Issue
-Now you can edit the project inside the `src` directory and can solve the issue.
+## Edit Code
+Now you can edit the project inside the `src` directory and can try to solve the issue.
 
 After you solved the issue or you want to save your progress you can show your changes with the command `git status`.
 ```
