@@ -17,6 +17,7 @@ git clone https://github.com/your_github_username/Tic-Tac-Toe.git
 cd Tic-Tac-Toe
 ```
 ## Create a new branch
+Replace the `your-branch-name` with a name for your branch
 ```
 git branch your-branch-name
 ```
