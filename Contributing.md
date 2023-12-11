@@ -9,6 +9,7 @@ If you fork the repository, the repository gets cloned to your own GitHub accoun
 ```
 git clone https://github.com/github_username/Tic-Tac-Toe.git
 ```
+3. Create and switch to a new branch
 
 # 3. Making Changes to the Project
 # 4. Submitting your code via a pull request
