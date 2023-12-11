@@ -40,5 +40,6 @@ With the `git add .` command you can add the whole folder to your local branch.
 ```
 git add .
 ```
+## Commit changes
 # 4. Submitting your code via a pull request
 # 5. Wait for us to merge and pull your request
