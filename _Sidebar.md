@@ -2,4 +2,5 @@
 <br>
 <br>
 **Contributung Guide**
-  [1. How to claim an Issue](https://github.com/Max-Meinel/Tic-Tac-Toe/wiki/Claim-an-Issue)
+<br>
+*Tabspace*[1. How to claim an Issue](https://github.com/Max-Meinel/Tic-Tac-Toe/wiki/Claim-an-Issue)
