@@ -3,11 +3,11 @@ sdfsdfsdfsdf
 
 # 2. Setting up your work enviornment
 ## Fork this repository
-Press the `Fork` button to fork the repository. Then the repository gets cloned to your own GitHub account, so you can work on it
+Press the `Fork` button to fork the repository. Then the repository gets cloned to your own GitHub account, so you can work on it.
 ![fork-repository](https://github.com/Max-Meinel/Tic-Tac-Toe/blob/main/media/fork_repository)
 
 ## Clone the repository to your Computer
-Change the `your_github_username` with your own GitHub username. The `git clone` command copies the repository to your computer
+Change the `your_github_username` with your own GitHub username. The `git clone` command copies the repository to your computer.
 ```
 git clone https://github.com/your_github_username/Tic-Tac-Toe.git
 ```
