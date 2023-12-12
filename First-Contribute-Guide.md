@@ -1,5 +1,7 @@
 # 1. How to claim an Issue
-sdfsdfsdfsdf
+Go to the Issues tab and choose a Issue wich is not assigned to someone.
+To work on an issue, comment on it to claim your interest in tackling it.
+Once claimed, wait for confirmation from the project owner regarding assignment or approval to proceed.
 
 # 2. Setting up your work enviornment
 ## Fork this repository
